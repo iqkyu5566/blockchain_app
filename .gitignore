@@ -1,0 +1,27 @@
+# Claude & AI tools
+CLAUDE.md
+.claude/
+.cursor/
+.copilot/
+.aider*
+.continue/
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+frontend/build/
+
+# Docker
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
